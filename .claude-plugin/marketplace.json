@@ -1,0 +1,15 @@
+{
+  "name": "my-claude-code-marketplace",
+  "description": "Custom skills and tools for Claude Code",
+  "owner": {
+    "name": "leyan",
+    "email": "leyan@example.com"
+  },
+  "plugins": [
+    {
+      "name": "jira",
+      "description": "Jira integration plugin for displaying and managing Jira issues",
+      "source": "./plugins/jira"
+    }
+  ]
+}
